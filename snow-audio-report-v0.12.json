@@ -1,0 +1,79 @@
+{
+  "version": "0.12.0",
+  "sample_rate": 44100,
+  "files": [
+    {
+      "file": "snow_crunch_1.wav",
+      "high_band_over_4khz_percent": 0.007889,
+      "peak_dbfs": -13.151,
+      "rms_dbfs": -29.902,
+      "sha256": "cdc22c24b041ab013134289580024d4bf19a2a9a70648aec10138a141551c253"
+    },
+    {
+      "file": "snow_crunch_2.wav",
+      "high_band_over_4khz_percent": 0.010377,
+      "peak_dbfs": -13.151,
+      "rms_dbfs": -26.54,
+      "sha256": "ba3da952c934dfe07812fee51939c57d413a959cbc2f10cedb27b18c1bc9208e"
+    },
+    {
+      "file": "snow_crunch_3.wav",
+      "high_band_over_4khz_percent": 0.010637,
+      "peak_dbfs": -13.151,
+      "rms_dbfs": -30.131,
+      "sha256": "499483d1092380dc4ae46fdb6cfabecfb8902d1db6aafb8ad61b2294ef83bdeb"
+    },
+    {
+      "file": "snow_pickup_1.wav",
+      "high_band_over_4khz_percent": 0.005296,
+      "peak_dbfs": -14.895,
+      "rms_dbfs": -32.354,
+      "sha256": "c896a77f5f87f2a18f1a986c2a3a6837998bb5d4dd036c8bebec683baa138591"
+    },
+    {
+      "file": "snow_pickup_2.wav",
+      "high_band_over_4khz_percent": 0.005944,
+      "peak_dbfs": -14.895,
+      "rms_dbfs": -30.093,
+      "sha256": "42a67b344735619439336beda6828f3a1e6a801194829558e0c37cba636e6ab6"
+    },
+    {
+      "file": "snow_pickup_3.wav",
+      "high_band_over_4khz_percent": 0.004965,
+      "peak_dbfs": -14.895,
+      "rms_dbfs": -30.582,
+      "sha256": "ffbbf12c69fd8c50c0b81535bf630e8511899d76838a74910f04c20cb7a8aea9"
+    },
+    {
+      "file": "snow_shovel_1.wav",
+      "high_band_over_4khz_percent": 0.006436,
+      "peak_dbfs": -10.458,
+      "rms_dbfs": -24.926,
+      "sha256": "3acdffef6caddb2219a5d308bef6b58a0048dfbcf022725c5c9bc5468f6b7017"
+    },
+    {
+      "file": "snow_shovel_2.wav",
+      "high_band_over_4khz_percent": 0.007006,
+      "peak_dbfs": -10.458,
+      "rms_dbfs": -24.554,
+      "sha256": "16323b0c9e97ef6cb72d905cd5e518e85ddcf67705f4f89897a32df8762928ce"
+    },
+    {
+      "file": "snow_shovel_3.wav",
+      "high_band_over_4khz_percent": 0.006399,
+      "peak_dbfs": -10.458,
+      "rms_dbfs": -25.734,
+      "sha256": "c7b2bc60ff263c9d9e0827fb761441f16d9c00f17c33e38efa729c43e8146724"
+    },
+    {
+      "file": "snow_shovel_4.wav",
+      "high_band_over_4khz_percent": 0.00645,
+      "peak_dbfs": -10.458,
+      "rms_dbfs": -24.73,
+      "sha256": "177020e88336c2ff6da9f91dce270df09044c2cd1b5a8c6f7d5e48bcf2a75a08"
+    }
+  ],
+  "preview": "10 strokes; .60s interval; -13dB effect gain; .7 master volume.",
+  "no_field_recordings": true,
+  "scope": "Signal analysis verifies peaks, click-free endpoints and low high-band energy. Human listening comfort is subjective."
+}

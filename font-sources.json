@@ -1,0 +1,14 @@
+[
+  {
+    "file": "assets/Pretendard-Regular.otf",
+    "source": "https://raw.githubusercontent.com/orioncactus/pretendard/main/packages/pretendard/dist/public/static/Pretendard-Regular.otf",
+    "sha256": "3ffbacde6ab8411f1d2db54bb9b1f0b3ee2a738932033722cf0388c06aed1c93",
+    "license": "SIL Open Font License 1.1; assets/Pretendard-LICENSE.txt"
+  },
+  {
+    "file": "assets/Pretendard-SemiBold.otf",
+    "source": "https://raw.githubusercontent.com/orioncactus/pretendard/main/packages/pretendard/dist/public/static/Pretendard-SemiBold.otf",
+    "sha256": "c89bc43027dc7cde5726e96223376f8eec09302b2fc1f8147fd5b57cfc376118",
+    "license": "SIL Open Font License 1.1; assets/Pretendard-LICENSE.txt"
+  }
+]

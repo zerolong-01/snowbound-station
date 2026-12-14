@@ -1,0 +1,76 @@
+{
+  "sample_rate": 44100,
+  "origin": "Original procedural granular foley; no field recordings or external samples.",
+  "files": [
+    {
+      "file": "snow_shovel_1.wav",
+      "seconds": 0.59,
+      "peak_dbfs": -10.46,
+      "rms_dbfs": -24.93,
+      "sha256": "3acdffef6caddb2219a5d308bef6b58a0048dfbcf022725c5c9bc5468f6b7017"
+    },
+    {
+      "file": "snow_shovel_2.wav",
+      "seconds": 0.6029931972789115,
+      "peak_dbfs": -10.46,
+      "rms_dbfs": -24.55,
+      "sha256": "16323b0c9e97ef6cb72d905cd5e518e85ddcf67705f4f89897a32df8762928ce"
+    },
+    {
+      "file": "snow_shovel_3.wav",
+      "seconds": 0.6159863945578231,
+      "peak_dbfs": -10.46,
+      "rms_dbfs": -25.73,
+      "sha256": "c7b2bc60ff263c9d9e0827fb761441f16d9c00f17c33e38efa729c43e8146724"
+    },
+    {
+      "file": "snow_shovel_4.wav",
+      "seconds": 0.6289795918367347,
+      "peak_dbfs": -10.46,
+      "rms_dbfs": -24.73,
+      "sha256": "177020e88336c2ff6da9f91dce270df09044c2cd1b5a8c6f7d5e48bcf2a75a08"
+    },
+    {
+      "file": "snow_crunch_1.wav",
+      "seconds": 0.26,
+      "peak_dbfs": -13.15,
+      "rms_dbfs": -29.9,
+      "sha256": "cdc22c24b041ab013134289580024d4bf19a2a9a70648aec10138a141551c253"
+    },
+    {
+      "file": "snow_crunch_2.wav",
+      "seconds": 0.2729931972789116,
+      "peak_dbfs": -13.15,
+      "rms_dbfs": -26.54,
+      "sha256": "ba3da952c934dfe07812fee51939c57d413a959cbc2f10cedb27b18c1bc9208e"
+    },
+    {
+      "file": "snow_crunch_3.wav",
+      "seconds": 0.28598639455782315,
+      "peak_dbfs": -13.15,
+      "rms_dbfs": -30.13,
+      "sha256": "499483d1092380dc4ae46fdb6cfabecfb8902d1db6aafb8ad61b2294ef83bdeb"
+    },
+    {
+      "file": "snow_pickup_1.wav",
+      "seconds": 0.31,
+      "peak_dbfs": -14.89,
+      "rms_dbfs": -32.35,
+      "sha256": "c896a77f5f87f2a18f1a986c2a3a6837998bb5d4dd036c8bebec683baa138591"
+    },
+    {
+      "file": "snow_pickup_2.wav",
+      "seconds": 0.32299319727891157,
+      "peak_dbfs": -14.89,
+      "rms_dbfs": -30.09,
+      "sha256": "42a67b344735619439336beda6828f3a1e6a801194829558e0c37cba636e6ab6"
+    },
+    {
+      "file": "snow_pickup_3.wav",
+      "seconds": 0.33598639455782314,
+      "peak_dbfs": -14.89,
+      "rms_dbfs": -30.58,
+      "sha256": "ffbbf12c69fd8c50c0b81535bf630e8511899d76838a74910f04c20cb7a8aea9"
+    }
+  ]
+}

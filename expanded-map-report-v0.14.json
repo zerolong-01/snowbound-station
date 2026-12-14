@@ -1,0 +1,314 @@
+{
+  "version": "0.14.0",
+  "engine": "Godot 4.7.2",
+  "platform": "Mac / Metal Forward+ / High",
+  "automated_checks": 171,
+  "exported_checks": [
+    "EXPANDED_MAP version=0.14.0 cells=4526 legacy_cells=1082 work=32722159.1441372 migration_progress=0.3 wallet=873.0 valid=true",
+    "SNOW_GEOMETRY vertices=216995 triangles=346644 curved_edges=3106 seam_matches=7850 query_matches=true initial_ms=223.259 local_ms=5.289 chunks=4 budget_batches=54 budget_drained=true partial_gap=0.0 slope_delta=0.0004768371582 valid=true"
+  ],
+  "map": {
+    "old_snow_cells": 1082,
+    "new_snow_cells": 4526,
+    "old_dimensions_m": [
+      51.6,
+      34.8
+    ],
+    "new_dimensions_m": [
+      102.0,
+      68.4
+    ],
+    "player_scale": [
+      1,
+      1,
+      1
+    ],
+    "camera_height_m": 2,
+    "base_walk_speed_m_s": 4.6
+  },
+  "balance_summary": [
+    {
+      "route": "숙련",
+      "minutes": 145.68,
+      "completed": true,
+      "upgrades": 48
+    },
+    {
+      "route": "표준",
+      "minutes": 188.65,
+      "completed": true,
+      "upgrades": 48
+    },
+    {
+      "route": "여유",
+      "minutes": 232.2,
+      "completed": true,
+      "upgrades": 48
+    },
+    {
+      "route": "표준·장비 우선",
+      "minutes": 181.88,
+      "completed": true,
+      "upgrades": 48
+    },
+    {
+      "route": "표준·자동화 우선",
+      "minutes": 191.39,
+      "completed": true,
+      "upgrades": 48
+    }
+  ],
+  "captures": [
+    {
+      "coins": 0,
+      "fps": 60.0,
+      "frame_ms_max": 0.0,
+      "frame_ms_p95": 0.0,
+      "height": 1080,
+      "legacy_work": 28344515.3741847,
+      "npc_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "player_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "profile_frames": 0,
+      "progress": 0.0,
+      "rebuild_ms": 169.511,
+      "rebuilt_chunks": 96,
+      "shot": "qa-v14-before",
+      "tiles": 4526,
+      "triangles": 346644,
+      "upgrades": 0,
+      "vertices": 216995,
+      "width": 1920,
+      "work": 32722159.1441372,
+      "rendered_snow_layout": "0.13.0",
+      "geometry_metrics_version": "0.14.0"
+    },
+    {
+      "coins": 0,
+      "fps": 60.0,
+      "frame_ms_max": 0.0,
+      "frame_ms_p95": 0.0,
+      "height": 1080,
+      "legacy_work": 28344515.3741847,
+      "npc_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "player_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "profile_frames": 0,
+      "progress": 0.0,
+      "rebuild_ms": 169.511,
+      "rebuilt_chunks": 96,
+      "shot": "qa-v14-after",
+      "tiles": 4526,
+      "triangles": 346644,
+      "upgrades": 0,
+      "vertices": 216995,
+      "width": 1920,
+      "work": 32722159.1441372,
+      "rendered_snow_layout": "0.14.0",
+      "geometry_metrics_version": "0.14.0"
+    },
+    {
+      "coins": 0,
+      "fps": 48.0,
+      "frame_ms_max": 0.0,
+      "frame_ms_p95": 0.0,
+      "height": 1080,
+      "legacy_work": 28344515.3741847,
+      "npc_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "player_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "profile_frames": 0,
+      "progress": 0.0,
+      "rebuild_ms": 169.511,
+      "rebuilt_chunks": 96,
+      "shot": "qa-v14-east",
+      "tiles": 4526,
+      "triangles": 346644,
+      "upgrades": 0,
+      "vertices": 216995,
+      "width": 1920,
+      "work": 32722159.1441372,
+      "rendered_snow_layout": "0.14.0",
+      "geometry_metrics_version": "0.14.0"
+    },
+    {
+      "coins": 0,
+      "fps": 55.0,
+      "frame_ms_max": 0.0,
+      "frame_ms_p95": 0.0,
+      "height": 1080,
+      "legacy_work": 28344515.3741847,
+      "npc_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "player_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "profile_frames": 0,
+      "progress": 0.0,
+      "rebuild_ms": 169.511,
+      "rebuilt_chunks": 96,
+      "shot": "qa-v14-west",
+      "tiles": 4526,
+      "triangles": 346644,
+      "upgrades": 0,
+      "vertices": 216995,
+      "width": 1920,
+      "work": 32722159.1441372,
+      "rendered_snow_layout": "0.14.0",
+      "geometry_metrics_version": "0.14.0"
+    },
+    {
+      "coins": 0,
+      "fps": 60.0,
+      "frame_ms_max": 0.0,
+      "frame_ms_p95": 0.0,
+      "height": 1080,
+      "legacy_work": 28344515.3741847,
+      "npc_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "player_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "profile_frames": 0,
+      "progress": 0.0,
+      "rebuild_ms": 169.511,
+      "rebuilt_chunks": 96,
+      "shot": "qa-v14-south",
+      "tiles": 4526,
+      "triangles": 346644,
+      "upgrades": 0,
+      "vertices": 216995,
+      "width": 1920,
+      "work": 32722159.1441372,
+      "rendered_snow_layout": "0.14.0",
+      "geometry_metrics_version": "0.14.0"
+    },
+    {
+      "coins": 873.0,
+      "fps": 60.0,
+      "frame_ms_max": 0.0,
+      "frame_ms_p95": 0.0,
+      "height": 1080,
+      "legacy_work": 28344515.3741847,
+      "npc_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "player_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "profile_frames": 0,
+      "progress": 0.300000000000002,
+      "rebuild_ms": 171.865,
+      "rebuilt_chunks": 96,
+      "shot": "qa-v14-migrated",
+      "tiles": 4526,
+      "triangles": 346644,
+      "upgrades": 3,
+      "vertices": 216995,
+      "width": 1920,
+      "work": 32722159.1441372,
+      "rendered_snow_layout": "0.14.0",
+      "geometry_metrics_version": "0.14.0"
+    },
+    {
+      "coins": 8.78127414445582,
+      "fps": 60.0,
+      "frame_ms_max": 16.6666666666667,
+      "frame_ms_p95": 16.6666666666667,
+      "height": 1080,
+      "legacy_work": 28344515.3741847,
+      "npc_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "player_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "profile_frames": 181,
+      "progress": 2.23632200480051e-06,
+      "rebuild_ms": 7.28,
+      "rebuilt_chunks": 2,
+      "shot": "qa-v14-base-digging",
+      "tiles": 4526,
+      "triangles": 346644,
+      "upgrades": 0,
+      "vertices": 216995,
+      "width": 1920,
+      "work": 32722159.1441372,
+      "rendered_snow_layout": "0.14.0",
+      "geometry_metrics_version": "0.14.0"
+    },
+    {
+      "coins": 86996.6333249716,
+      "fps": 60.0,
+      "frame_ms_max": 16.6666666666667,
+      "frame_ms_p95": 16.6666666666667,
+      "height": 1080,
+      "legacy_work": 28344515.3741847,
+      "npc_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "player_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "profile_frames": 181,
+      "progress": 0.00689696969024245,
+      "rebuild_ms": 5.109,
+      "rebuilt_chunks": 2,
+      "shot": "qa-v14-late-digging",
+      "tiles": 4526,
+      "triangles": 346644,
+      "upgrades": 48,
+      "vertices": 216995,
+      "width": 1920,
+      "work": 32722159.1441372,
+      "rendered_snow_layout": "0.14.0",
+      "geometry_metrics_version": "0.14.0"
+    }
+  ],
+  "windows_hardware_tested": false,
+  "fixture": "Separate native QA with fixed overview cameras, migration and full-upgrade fixtures. Before renders old snow extent under the current background; geometry counters describe v0.14. Actual player save not reset.",
+  "profile_scope": "Short warmed-up digging samples, not a long-session or other-hardware guarantee."
+}

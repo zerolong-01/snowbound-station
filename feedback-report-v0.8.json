@@ -1,0 +1,50 @@
+{
+  "version": "0.8.0",
+  "engine": "Godot 4.7.2",
+  "platform": "Mac M5 / Metal Forward+ / High",
+  "captures": [
+    {
+      "fps": 60.0,
+      "height": 1080,
+      "shot": "qa-v08-title",
+      "width": 1920
+    },
+    {
+      "fps": 51.0,
+      "height": 1080,
+      "shot": "qa-v08-collect",
+      "width": 1920
+    },
+    {
+      "fps": 52.0,
+      "height": 1080,
+      "shot": "qa-v08-melt",
+      "width": 1920
+    },
+    {
+      "fps": 53.0,
+      "height": 1080,
+      "shot": "qa-v08-thermal",
+      "width": 1920
+    },
+    {
+      "fps": 60.0,
+      "height": 1080,
+      "shot": "qa-v08-performance",
+      "width": 1920
+    }
+  ],
+  "events": {
+    "collect": 36,
+    "income": 131,
+    "melter": 51,
+    "remote": 0
+  },
+  "demo_frames": 215,
+  "demo_wall_seconds": 11.926,
+  "audio_sample_rate": 48000,
+  "audio_channels": 2,
+  "audio_peak": 0.263763427734375,
+  "fixture": "Separate test project; capacity, melting input and passive income set only for demonstration.",
+  "windows_hardware_tested": false
+}

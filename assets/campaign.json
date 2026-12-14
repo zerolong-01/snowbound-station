@@ -1,0 +1,866 @@
+{
+  "version": "0.14.0",
+  "target_minutes": 180,
+  "goal_tons": 1000000,
+  "density_scale": 2600,
+  "coin_per_mass": 0.12,
+  "repair_costs": [
+    1200,
+    3500,
+    6000
+  ],
+  "base_stats": {
+    "radius": 1.45,
+    "power": 0.85,
+    "capacity": 200,
+    "move": 4.6,
+    "sprint": 6.8,
+    "move_bonus": 1,
+    "melt_rate": 110,
+    "melt_capacity_rate": 0.8,
+    "melt_multiplier": 1,
+    "melt_radius": 3.6,
+    "remote_rate": 0,
+    "remote_full": 0,
+    "coin_multiplier": 1,
+    "drone_count": 0,
+    "drone_power": 0.9,
+    "drone_radius": 1.2,
+    "drone_range": 12,
+    "drone_speed": 5,
+    "drone_yield": 1,
+    "repair_multiplier": 1
+  },
+  "nodes": [
+    {
+      "branch": 0,
+      "cost": 120,
+      "desc": "넓은 삽날을 장착합니다. 제설 반경 1.45 → 1.95m, 기본 작업 속도 증가.",
+      "id": "tool_1",
+      "name": "넓은 눈삽",
+      "req": [],
+      "tier": 0,
+      "effects": {
+        "max": {
+          "radius": 1.95,
+          "power": 1.1
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 0,
+      "cost": 1800,
+      "desc": "전동 제설기를 해금합니다. 반경 2.75m. 회전 날개로 깊은 눈을 빠르게 걷어냅니다.",
+      "id": "tool_2",
+      "name": "회전식 제설기",
+      "req": [
+        "tool_1"
+      ],
+      "tier": 1,
+      "effects": {
+        "max": {
+          "radius": 2.75,
+          "power": 1.85
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 0,
+      "cost": 14000,
+      "desc": "열풍기를 해금합니다. 기본 반경 3.7m, 강력한 제설 성능.",
+      "id": "tool_3",
+      "name": "고출력 열풍기",
+      "req": [
+        "tool_2"
+      ],
+      "tier": 2,
+      "effects": {
+        "max": {
+          "radius": 3.7,
+          "power": 3.1
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 0,
+      "cost": 32000,
+      "desc": "모든 장비의 작업 반경 +20%, 제설 속도 +25%. 선행: 고출력 열풍기 + 정밀 제설.",
+      "id": "tool_4",
+      "name": "확산 노즐",
+      "req": [
+        "tool_3",
+        "work_2"
+      ],
+      "tier": 3,
+      "effects": {
+        "mul": {
+          "radius": 1.2,
+          "power": 1.25
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 1,
+      "cost": 80,
+      "desc": "모든 장비의 제설 속도가 20% 증가합니다.",
+      "id": "work_1",
+      "name": "강한 팔",
+      "req": [],
+      "tier": 0,
+      "effects": {
+        "mul": {
+          "power": 1.2
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 1,
+      "cost": 450,
+      "desc": "작업 반경이 15% 증가합니다. 넓은 구역과 눈더미 가장자리를 한 번에 처리합니다.",
+      "id": "work_2",
+      "name": "정밀 제설",
+      "req": [
+        "work_1"
+      ],
+      "tier": 1,
+      "effects": {
+        "mul": {
+          "radius": 1.15
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 1,
+      "cost": 1400,
+      "desc": "제설 속도 +35%. 깊은 눈을 파내는 시간이 줄어듭니다.",
+      "id": "work_3",
+      "name": "연속 작업",
+      "req": [
+        "work_1"
+      ],
+      "tier": 2,
+      "effects": {
+        "mul": {
+          "power": 1.35
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 1,
+      "cost": 6500,
+      "desc": "제설 속도 +50%. 정밀 제설과 연속 작업을 모두 익히면 해금됩니다.",
+      "id": "work_4",
+      "name": "강화 구동계",
+      "req": [
+        "work_2",
+        "work_3"
+      ],
+      "tier": 3,
+      "effects": {
+        "mul": {
+          "power": 1.5
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 2,
+      "cost": 150,
+      "desc": "수거 용량 200 → 600. 한 번에 세 배의 눈을 운반합니다.",
+      "id": "bag_1",
+      "name": "대형 수거함",
+      "req": [],
+      "tier": 0,
+      "effects": {
+        "max": {
+          "capacity": 600
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 2,
+      "cost": 1600,
+      "desc": "수거 용량 600 → 2,200. 기계식 압축으로 융설기 왕복을 줄입니다.",
+      "id": "bag_2",
+      "name": "압축 수거 장치",
+      "req": [
+        "bag_1"
+      ],
+      "tier": 1,
+      "effects": {
+        "max": {
+          "capacity": 2200
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 2,
+      "cost": 8500,
+      "desc": "수거 용량 2,200 → 6,200. 대형 장비의 수거량을 감당합니다.",
+      "id": "bag_3",
+      "name": "대용량 탱크",
+      "req": [
+        "bag_2"
+      ],
+      "tier": 2,
+      "effects": {
+        "max": {
+          "capacity": 6200
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 2,
+      "cost": 22000,
+      "desc": "어디서든 매초 수거 용량의 12%를 자동 환전합니다. 선행: 대용량 탱크 + 급속 융설.",
+      "id": "bag_4",
+      "name": "원격 융설관",
+      "req": [
+        "bag_3",
+        "eco_2"
+      ],
+      "tier": 3,
+      "effects": {
+        "max": {
+          "remote_rate": 0.12
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 3,
+      "cost": 200,
+      "desc": "걷기와 달리기 속도가 15% 증가합니다.",
+      "id": "move_1",
+      "name": "가벼운 방한화",
+      "req": [],
+      "tier": 0,
+      "effects": {
+        "add": {
+          "move_bonus": 0.15
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 3,
+      "cost": 550,
+      "desc": "달리기 속도 추가 +20%. 융설기와 작업 지점 사이를 빠르게 오갑니다.",
+      "id": "move_2",
+      "name": "스프린트 훈련",
+      "req": [
+        "move_1"
+      ],
+      "tier": 1,
+      "effects": {
+        "mul": {
+          "sprint": 1.2
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 3,
+      "cost": 1300,
+      "desc": "걷기와 달리기 속도 추가 +15%. 두꺼운 눈 위에서의 이동을 개선합니다.",
+      "id": "move_3",
+      "name": "눈길 보행",
+      "req": [
+        "move_1"
+      ],
+      "tier": 2,
+      "effects": {
+        "add": {
+          "move_bonus": 0.15
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 3,
+      "cost": 5000,
+      "desc": "모든 이동 속도 추가 +20%. 스프린트 훈련과 눈길 보행을 모두 익히면 해금됩니다.",
+      "id": "move_4",
+      "name": "현장 기동력",
+      "req": [
+        "move_2",
+        "move_3"
+      ],
+      "tier": 3,
+      "effects": {
+        "add": {
+          "move_bonus": 0.2
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 4,
+      "cost": 100,
+      "desc": "눈 환전 수익이 15% 증가합니다. 직접 수거와 제설 드론에 모두 적용됩니다.",
+      "id": "eco_1",
+      "name": "열 회수",
+      "req": [],
+      "tier": 0,
+      "effects": {
+        "add": {
+          "coin_multiplier": 0.15
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 4,
+      "cost": 700,
+      "desc": "융설기 처리 속도 +50%, 환전 수익 추가 +10%. 원격 융설관의 선행 조건입니다.",
+      "id": "eco_2",
+      "name": "급속 융설",
+      "req": [
+        "eco_1"
+      ],
+      "tier": 1,
+      "effects": {
+        "add": {
+          "coin_multiplier": 0.1
+        },
+        "mul": {
+          "melt_multiplier": 1.5
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 4,
+      "cost": 2400,
+      "desc": "환전 수익 추가 +25%. 같은 눈으로 더 많은 장비를 구매할 수 있습니다.",
+      "id": "eco_3",
+      "name": "재활용 계약",
+      "req": [
+        "eco_1"
+      ],
+      "tier": 2,
+      "effects": {
+        "add": {
+          "coin_multiplier": 0.25
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 4,
+      "cost": 7000,
+      "desc": "시설 복구 비용 -30%. 급속 융설과 재활용 계약을 모두 갖추면 해금됩니다.",
+      "id": "eco_4",
+      "name": "정비 지원",
+      "req": [
+        "eco_2",
+        "eco_3"
+      ],
+      "tier": 3,
+      "effects": {
+        "mul": {
+          "repair_multiplier": 0.7
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 5,
+      "cost": 450,
+      "desc": "자동 제설 드론 1기를 해금합니다. 주변 12m의 눈을 수거하고 자동 환전합니다.",
+      "id": "auto_1",
+      "name": "제설 드론",
+      "req": [],
+      "tier": 0,
+      "effects": {
+        "add": {
+          "drone_count": 1
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 5,
+      "cost": 3200,
+      "desc": "제설 드론 1기를 추가합니다. 두 기가 서로 다른 지점에서 동시에 작업합니다.",
+      "id": "auto_2",
+      "name": "두 번째 드론",
+      "req": [
+        "auto_1"
+      ],
+      "tier": 1,
+      "effects": {
+        "add": {
+          "drone_count": 1
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 5,
+      "cost": 7000,
+      "desc": "드론 제설 속도 두 배, 반경 1.2 → 1.7m. 드론 추가와 독립적으로 선택할 수 있습니다.",
+      "id": "auto_3",
+      "name": "고출력 흡입",
+      "req": [
+        "auto_1"
+      ],
+      "tier": 2,
+      "effects": {
+        "max": {
+          "drone_power": 1.8,
+          "drone_radius": 1.7
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "branch": 5,
+      "cost": 18000,
+      "desc": "두 번째 드론과 고출력 흡입을 모두 갖추면 탐색 범위가 역 전체로 확장됩니다.",
+      "id": "auto_4",
+      "name": "광역 자동 탐색",
+      "req": [
+        "auto_2",
+        "auto_3"
+      ],
+      "tier": 3,
+      "effects": {
+        "max": {
+          "drone_range": 200
+        }
+      },
+      "clear_gate": 0
+    },
+    {
+      "id": "tool_5",
+      "branch": 0,
+      "tier": 4,
+      "name": "이중 모터",
+      "cost": 113800,
+      "req": [
+        "tool_4"
+      ],
+      "desc": "제설 속도 +35%. 두 개의 모터가 압설을 함께 분쇄합니다.",
+      "effects": {
+        "mul": {
+          "power": 1.35
+        }
+      },
+      "clear_gate": 0.04
+    },
+    {
+      "id": "tool_6",
+      "branch": 0,
+      "tier": 5,
+      "name": "광역 제설 헤드",
+      "cost": 126000,
+      "req": [
+        "tool_4"
+      ],
+      "desc": "작업 반경 +25%. 넓어진 헤드로 여러 눈길을 한 번에 걷어냅니다.",
+      "effects": {
+        "mul": {
+          "radius": 1.25
+        }
+      },
+      "clear_gate": 0.04
+    },
+    {
+      "id": "tool_7",
+      "branch": 0,
+      "tier": 6,
+      "name": "과급 터빈",
+      "cost": 271200,
+      "req": [
+        "tool_5",
+        "tool_6"
+      ],
+      "desc": "제설 속도 +50%. 두 장비 연구를 합쳐 고출력 터빈을 가동합니다.",
+      "effects": {
+        "mul": {
+          "power": 1.5
+        }
+      },
+      "clear_gate": 0.2
+    },
+    {
+      "id": "tool_8",
+      "branch": 0,
+      "tier": 7,
+      "name": "극저온 돌파",
+      "cost": 560000,
+      "req": [
+        "tool_7"
+      ],
+      "desc": "제설 속도 +70%. 열차를 덮은 깊은 압설을 돌파합니다.",
+      "effects": {
+        "mul": {
+          "power": 1.7
+        }
+      },
+      "clear_gate": 0.45
+    },
+    {
+      "id": "work_5",
+      "branch": 1,
+      "tier": 4,
+      "name": "압설 분쇄",
+      "cost": 49000,
+      "req": [
+        "work_4"
+      ],
+      "desc": "제설 속도 +30%. 다져진 눈의 약한 층을 공략합니다.",
+      "effects": {
+        "mul": {
+          "power": 1.3
+        }
+      },
+      "clear_gate": 0.04
+    },
+    {
+      "id": "work_6",
+      "branch": 1,
+      "tier": 5,
+      "name": "연쇄 제설",
+      "cost": 61200,
+      "req": [
+        "work_4"
+      ],
+      "desc": "작업 반경 +12%. 옆 눈길까지 이어서 제설합니다.",
+      "effects": {
+        "mul": {
+          "radius": 1.12
+        }
+      },
+      "clear_gate": 0.04
+    },
+    {
+      "id": "work_7",
+      "branch": 1,
+      "tier": 6,
+      "name": "현장 숙련",
+      "cost": 166200,
+      "req": [
+        "work_5",
+        "work_6"
+      ],
+      "desc": "제설 속도 +40%. 분쇄와 연쇄 제설 기술을 함께 운용합니다.",
+      "effects": {
+        "mul": {
+          "power": 1.4
+        }
+      },
+      "clear_gate": 0.2
+    },
+    {
+      "id": "work_8",
+      "branch": 1,
+      "tier": 7,
+      "name": "무정지 작업",
+      "cost": 367500,
+      "req": [
+        "work_7"
+      ],
+      "desc": "제설 속도 +60%. 마지막 눈더미까지 빠르게 마무리합니다.",
+      "effects": {
+        "mul": {
+          "power": 1.6
+        }
+      },
+      "clear_gate": 0.45
+    },
+    {
+      "id": "bag_5",
+      "branch": 2,
+      "tier": 4,
+      "name": "이중 압축실",
+      "cost": 78800,
+      "req": [
+        "bag_4"
+      ],
+      "desc": "수거 용량 ×2. 더 긴 작업 시간을 확보합니다.",
+      "effects": {
+        "mul": {
+          "capacity": 2
+        }
+      },
+      "clear_gate": 0.04
+    },
+    {
+      "id": "bag_6",
+      "branch": 2,
+      "tier": 5,
+      "name": "고속 전송관",
+      "cost": 91000,
+      "req": [
+        "bag_4"
+      ],
+      "desc": "원격 융설 속도 ×2, 융설기 처리 속도 ×2.",
+      "effects": {
+        "mul": {
+          "remote_rate": 2,
+          "melt_multiplier": 2
+        }
+      },
+      "clear_gate": 0.04
+    },
+    {
+      "id": "bag_7",
+      "branch": 2,
+      "tier": 6,
+      "name": "진공 수송망",
+      "cost": 218800,
+      "req": [
+        "bag_5",
+        "bag_6"
+      ],
+      "desc": "수거 용량 ×2, 원격 융설 속도 ×2.",
+      "effects": {
+        "mul": {
+          "capacity": 2,
+          "remote_rate": 2
+        }
+      },
+      "clear_gate": 0.2
+    },
+    {
+      "id": "bag_8",
+      "branch": 2,
+      "tier": 7,
+      "name": "중앙 자동 융설",
+      "cost": 437500,
+      "req": [
+        "bag_7"
+      ],
+      "desc": "수거한 눈을 장소와 용량에 관계없이 즉시 환전합니다. 왕복 없이 연속 제설!",
+      "effects": {
+        "max": {
+          "remote_full": 1
+        }
+      },
+      "clear_gate": 0.45
+    },
+    {
+      "id": "move_5",
+      "branch": 3,
+      "tier": 4,
+      "name": "설상 보조",
+      "cost": 26200,
+      "req": [
+        "move_4"
+      ],
+      "desc": "걷기와 달리기 속도 +25%.",
+      "effects": {
+        "mul": {
+          "move": 1.25,
+          "sprint": 1.25
+        }
+      },
+      "clear_gate": 0.04
+    },
+    {
+      "id": "move_6",
+      "branch": 3,
+      "tier": 5,
+      "name": "신속 회수",
+      "cost": 31500,
+      "req": [
+        "move_4"
+      ],
+      "desc": "융설기 사용 반경 +2m. 접근하는 동안 수거함을 비웁니다.",
+      "effects": {
+        "add": {
+          "melt_radius": 2
+        }
+      },
+      "clear_gate": 0.04
+    },
+    {
+      "id": "move_7",
+      "branch": 3,
+      "tier": 6,
+      "name": "긴급 출동",
+      "cost": 96200,
+      "req": [
+        "move_5",
+        "move_6"
+      ],
+      "desc": "걷기와 달리기 속도 +30%.",
+      "effects": {
+        "mul": {
+          "move": 1.3,
+          "sprint": 1.3
+        }
+      },
+      "clear_gate": 0.2
+    },
+    {
+      "id": "move_8",
+      "branch": 3,
+      "tier": 7,
+      "name": "설원 질주",
+      "cost": 175000,
+      "req": [
+        "move_7"
+      ],
+      "desc": "달리기 속도 +50%. 복구 시설과 남은 눈길 사이를 빠르게 이동합니다.",
+      "effects": {
+        "mul": {
+          "sprint": 1.5
+        }
+      },
+      "clear_gate": 0.45
+    },
+    {
+      "id": "eco_5",
+      "branch": 4,
+      "tier": 4,
+      "name": "심층 열교환",
+      "cost": 49000,
+      "req": [
+        "eco_4"
+      ],
+      "desc": "모든 눈 환전 수익 추가 +25%.",
+      "effects": {
+        "add": {
+          "coin_multiplier": 0.25
+        }
+      },
+      "clear_gate": 0.04
+    },
+    {
+      "id": "eco_6",
+      "branch": 4,
+      "tier": 5,
+      "name": "운송 계약",
+      "cost": 59500,
+      "req": [
+        "eco_4"
+      ],
+      "desc": "제설 드론의 환전 수익 +40%.",
+      "effects": {
+        "add": {
+          "drone_yield": 0.4
+        }
+      },
+      "clear_gate": 0.04
+    },
+    {
+      "id": "eco_7",
+      "branch": 4,
+      "tier": 6,
+      "name": "에너지 재활용",
+      "cost": 166200,
+      "req": [
+        "eco_5",
+        "eco_6"
+      ],
+      "desc": "모든 눈 환전 수익 추가 +35%.",
+      "effects": {
+        "add": {
+          "coin_multiplier": 0.35
+        }
+      },
+      "clear_gate": 0.2
+    },
+    {
+      "id": "eco_8",
+      "branch": 4,
+      "tier": 7,
+      "name": "역장 특별 계약",
+      "cost": 367500,
+      "req": [
+        "eco_7"
+      ],
+      "desc": "모든 눈 환전 수익 ×1.5. 최종 장비 연구를 가속합니다.",
+      "effects": {
+        "mul": {
+          "coin_multiplier": 1.5
+        }
+      },
+      "clear_gate": 0.45
+    },
+    {
+      "id": "auto_5",
+      "branch": 5,
+      "tier": 4,
+      "name": "정밀 항법",
+      "cost": 73500,
+      "req": [
+        "auto_4"
+      ],
+      "desc": "드론 제설 속도 +60%. 눈더미를 더 빠르게 처리합니다.",
+      "effects": {
+        "mul": {
+          "drone_power": 1.6
+        }
+      },
+      "clear_gate": 0.04
+    },
+    {
+      "id": "auto_6",
+      "branch": 5,
+      "tier": 5,
+      "name": "군집 편대",
+      "cost": 96200,
+      "req": [
+        "auto_4"
+      ],
+      "desc": "제설 드론 2기 추가. 최대 4기가 서로 다른 눈길에서 작업합니다.",
+      "effects": {
+        "add": {
+          "drone_count": 2
+        }
+      },
+      "clear_gate": 0.04
+    },
+    {
+      "id": "auto_7",
+      "branch": 5,
+      "tier": 6,
+      "name": "공유 제설망",
+      "cost": 236200,
+      "req": [
+        "auto_5",
+        "auto_6"
+      ],
+      "desc": "드론 제설 속도 +80%, 제설 반경 +20%.",
+      "effects": {
+        "mul": {
+          "drone_power": 1.8,
+          "drone_radius": 1.2
+        }
+      },
+      "clear_gate": 0.2
+    },
+    {
+      "id": "auto_8",
+      "branch": 5,
+      "tier": 7,
+      "name": "폭설 대응 체계",
+      "cost": 490000,
+      "req": [
+        "auto_7"
+      ],
+      "desc": "드론 제설 속도 ×2.5. 역 전체를 자동 정리하는 마지막 편대 강화.",
+      "effects": {
+        "mul": {
+          "drone_power": 2.5
+        }
+      },
+      "clear_gate": 0.45
+    }
+  ],
+  "outer_density_multiplier": 0.1
+}

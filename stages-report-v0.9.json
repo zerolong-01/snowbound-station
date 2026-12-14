@@ -1,0 +1,154 @@
+[
+  {
+    "camera": [
+      11.1525802612305,
+      5.9167537689209,
+      31.2218532562256
+    ],
+    "fps": 60.0,
+    "height": 1080,
+    "markers": [
+      true,
+      false,
+      false
+    ],
+    "mission": "승강장 전력 복구",
+    "shot": "qa-v09-title",
+    "stage": 0,
+    "title_active": true,
+    "width": 1920
+  },
+  {
+    "camera": [
+      11.2219619750977,
+      5.92475843429565,
+      31.1996593475342
+    ],
+    "fps": 60.0,
+    "height": 1080,
+    "markers": [
+      true,
+      false,
+      false
+    ],
+    "mission": "승강장 전력 복구",
+    "shot": "qa-v09-title-motion",
+    "stage": 0,
+    "title_active": true,
+    "width": 1920
+  },
+  {
+    "camera": [
+      11.2434730529785,
+      5.92734336853027,
+      31.1904182434082
+    ],
+    "fps": 37.0,
+    "height": 1080,
+    "markers": [
+      true,
+      false,
+      false
+    ],
+    "mission": "승강장 전력 복구",
+    "shot": "qa-v09-title-settings",
+    "stage": 0,
+    "title_active": true,
+    "width": 1920
+  },
+  {
+    "camera": [
+      11.2434730529785,
+      5.92734336853027,
+      31.1904182434082
+    ],
+    "fps": 60.0,
+    "height": 1080,
+    "markers": [
+      true,
+      false,
+      false
+    ],
+    "mission": "승강장 전력 복구",
+    "shot": "qa-v09-stage-1",
+    "stage": 0,
+    "title_active": false,
+    "width": 1920
+  },
+  {
+    "camera": [
+      11.2434730529785,
+      5.92734336853027,
+      31.1904182434082
+    ],
+    "fps": 60.0,
+    "height": 1080,
+    "markers": [
+      false,
+      true,
+      false
+    ],
+    "mission": "선로 전환기 수리",
+    "shot": "qa-v09-stage-2",
+    "stage": 1,
+    "title_active": false,
+    "width": 1920
+  },
+  {
+    "camera": [
+      11.2434730529785,
+      5.92734336853027,
+      31.1904182434082
+    ],
+    "fps": 60.0,
+    "height": 1080,
+    "markers": [
+      false,
+      false,
+      true
+    ],
+    "mission": "역사 입구 개방",
+    "shot": "qa-v09-stage-3",
+    "stage": 2,
+    "title_active": false,
+    "width": 1920
+  },
+  {
+    "camera": [
+      11.2434730529785,
+      5.92734336853027,
+      31.1904182434082
+    ],
+    "fps": 60.0,
+    "height": 1080,
+    "markers": [
+      false,
+      false,
+      false
+    ],
+    "mission": "마지막 열차 출발",
+    "shot": "qa-v09-stage-4",
+    "stage": 3,
+    "title_active": false,
+    "width": 1920
+  },
+  {
+    "camera": [
+      11.2434730529785,
+      5.92734336853027,
+      31.1904182434082
+    ],
+    "fps": 60.0,
+    "height": 720,
+    "markers": [
+      false,
+      false,
+      false
+    ],
+    "mission": "마지막 열차 출발",
+    "shot": "qa-v09-small-window",
+    "stage": 3,
+    "title_active": false,
+    "width": 1280
+  }
+]

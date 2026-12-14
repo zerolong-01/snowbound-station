@@ -1,0 +1,150 @@
+{
+  "version": "0.11.0",
+  "engine": "Godot 4.7.2",
+  "platform": "Mac / Metal Forward+",
+  "captures": [
+    {
+      "body": "",
+      "body_height": 120.0,
+      "font": "res://assets/Pretendard-Regular.otf",
+      "font_size": 20,
+      "fps": 60.0,
+      "height": 1080,
+      "lines": 1,
+      "menu_texts": [
+        "설원역",
+        "SNOWBOUND STATION",
+        "›",
+        "ENTER 선택   ·   방향키 이동",
+        "v0.11  /  싱글 플레이"
+      ],
+      "minimum_height": 25.0,
+      "outline": 0,
+      "shot": "qa-v11-title",
+      "width": 1920
+    },
+    {
+      "body": "녹인 눈은 마을의 급수와 난방에 쓸 거예요. 제설 작업비로 장비를 손보면, 다음 길은 조금 더 쉽게 열 수 있겠죠.",
+      "body_height": 120.0,
+      "font": "res://assets/Pretendard-Regular.otf",
+      "font_size": 20,
+      "fps": 60.0,
+      "height": 1080,
+      "lines": 2,
+      "menu_texts": [
+        "설원역",
+        "SNOWBOUND STATION",
+        "›",
+        "ENTER 선택   ·   방향키 이동",
+        "v0.11  /  싱글 플레이"
+      ],
+      "minimum_height": 56.0,
+      "outline": 0,
+      "shot": "qa-v11-radio-snow",
+      "width": 1920
+    },
+    {
+      "body": "녹인 눈은 마을의 급수와 난방에 쓸 거예요. 제설 작업비로 장비를 손보면, 다음 길은 조금 더 쉽게 열 수 있겠죠.",
+      "body_height": 120.0,
+      "font": "res://assets/Pretendard-Regular.otf",
+      "font_size": 20,
+      "fps": 60.0,
+      "height": 1080,
+      "lines": 2,
+      "menu_texts": [
+        "설원역",
+        "SNOWBOUND STATION",
+        "›",
+        "ENTER 선택   ·   방향키 이동",
+        "v0.11  /  싱글 플레이"
+      ],
+      "minimum_height": 56.0,
+      "outline": 0,
+      "shot": "qa-v11-radio-station",
+      "width": 1920
+    },
+    {
+      "body": "폭설로 설원선이 끊긴 지 사흘째. 역에 멈춘 07호가 산골 마을과 도시를 다시 이을 수 있습니다. 정비사 하늘과 함께 작은 길부터 열어봅시다.",
+      "body_height": 120.0,
+      "font": "res://assets/Pretendard-Regular.otf",
+      "font_size": 20,
+      "fps": 60.0,
+      "height": 1080,
+      "lines": 2,
+      "menu_texts": [
+        "설원역",
+        "SNOWBOUND STATION",
+        "›",
+        "ENTER 선택   ·   방향키 이동",
+        "v0.11  /  싱글 플레이"
+      ],
+      "minimum_height": 56.0,
+      "outline": 0,
+      "shot": "qa-v11-radio-long",
+      "width": 1920
+    },
+    {
+      "body": "폭설로 설원선이 끊긴 지 사흘째. 역에 멈춘 07호가 산골 마을과 도시를 다시 이을 수 있습니다. 정비사 하늘과 함께 작은 길부터 열어봅시다.",
+      "body_height": 120.0,
+      "font": "res://assets/Pretendard-Regular.otf",
+      "font_size": 20,
+      "fps": 60.0,
+      "height": 1080,
+      "lines": 2,
+      "menu_texts": [
+        "설원역",
+        "SNOWBOUND STATION",
+        "›",
+        "ENTER 선택   ·   방향키 이동",
+        "v0.11  /  싱글 플레이"
+      ],
+      "minimum_height": 56.0,
+      "outline": 0,
+      "shot": "qa-v11-tutorial",
+      "width": 1920
+    },
+    {
+      "body": "폭설로 설원선이 끊긴 지 사흘째. 역에 멈춘 07호가 산골 마을과 도시를 다시 이을 수 있습니다. 정비사 하늘과 함께 작은 길부터 열어봅시다.",
+      "body_height": 120.0,
+      "font": "res://assets/Pretendard-Regular.otf",
+      "font_size": 20,
+      "fps": 60.0,
+      "height": 1080,
+      "lines": 2,
+      "menu_texts": [
+        "설원역",
+        "SNOWBOUND STATION",
+        "›",
+        "ENTER 선택   ·   방향키 이동",
+        "v0.11  /  싱글 플레이"
+      ],
+      "minimum_height": 56.0,
+      "outline": 0,
+      "shot": "qa-v11-journal",
+      "width": 1920
+    },
+    {
+      "body": "폭설로 설원선이 끊긴 지 사흘째. 역에 멈춘 07호가 산골 마을과 도시를 다시 이을 수 있습니다. 정비사 하늘과 함께 작은 길부터 열어봅시다.",
+      "body_height": 120.0,
+      "font": "res://assets/Pretendard-Regular.otf",
+      "font_size": 20,
+      "fps": 60.0,
+      "height": 720,
+      "lines": 2,
+      "menu_texts": [
+        "설원역",
+        "SNOWBOUND STATION",
+        "›",
+        "ENTER 선택   ·   방향키 이동",
+        "v0.11  /  싱글 플레이"
+      ],
+      "minimum_height": 56.0,
+      "outline": 0,
+      "shot": "qa-v11-small-window",
+      "width": 1280
+    }
+  ],
+  "fixture": "Isolated native QA project; story/tutorial states prepared only for screenshots. Actual user save not reset.",
+  "windows_hardware_tested": false,
+  "main_mac_app_title_verified": true
+}

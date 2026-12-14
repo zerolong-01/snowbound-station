@@ -1,0 +1,328 @@
+{
+  "version": "0.10.0",
+  "engine": "Godot 4.7.2",
+  "platform": "Mac M5 / Metal Forward+ / High",
+  "captures": [
+    {
+      "bag": 0,
+      "bag_text": "0.0 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 0,
+      "coins_text": "0.0",
+      "fps": 60.0,
+      "guide_target": "",
+      "height": 1080,
+      "intro_seen": false,
+      "lesson": 0,
+      "mission_visible": true,
+      "modal": false,
+      "seen": [
+        "arrival"
+      ],
+      "shot": "qa-v10-title",
+      "width": 1920
+    },
+    {
+      "bag": 0,
+      "bag_text": "0.0 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 0,
+      "coins_text": "0.0",
+      "fps": 56.0,
+      "guide_target": "",
+      "height": 1080,
+      "intro_seen": false,
+      "lesson": 0,
+      "mission_visible": true,
+      "modal": true,
+      "seen": [
+        "arrival"
+      ],
+      "shot": "qa-v10-opening",
+      "width": 1920
+    },
+    {
+      "bag": 0,
+      "bag_text": "0.0 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 0,
+      "coins_text": "0.0",
+      "fps": 60.0,
+      "guide_target": "",
+      "height": 1080,
+      "intro_seen": true,
+      "lesson": 0,
+      "mission_visible": false,
+      "modal": false,
+      "seen": [
+        "arrival"
+      ],
+      "shot": "qa-v10-look",
+      "width": 1920
+    },
+    {
+      "bag": 0,
+      "bag_text": "0.0 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 0,
+      "coins_text": "0.0",
+      "fps": 60.0,
+      "guide_target": "",
+      "height": 1080,
+      "intro_seen": true,
+      "lesson": 1,
+      "mission_visible": false,
+      "modal": false,
+      "seen": [
+        "arrival"
+      ],
+      "shot": "qa-v10-walk",
+      "width": 1920
+    },
+    {
+      "bag": 0,
+      "bag_text": "0.0 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 0,
+      "coins_text": "0.0",
+      "fps": 60.0,
+      "guide_target": "",
+      "height": 1080,
+      "intro_seen": true,
+      "lesson": 2,
+      "mission_visible": false,
+      "modal": false,
+      "seen": [
+        "arrival"
+      ],
+      "shot": "qa-v10-collect",
+      "width": 1920
+    },
+    {
+      "bag": 24.7238552046644,
+      "bag_text": "0.9 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 0,
+      "coins_text": "0.0",
+      "fps": 60.0,
+      "guide_target": "융설기",
+      "height": 1080,
+      "intro_seen": true,
+      "lesson": 3,
+      "mission_visible": false,
+      "modal": false,
+      "seen": [
+        "arrival"
+      ],
+      "shot": "qa-v10-melter",
+      "width": 1920
+    },
+    {
+      "bag": 8.72385520466444,
+      "bag_text": "0.3 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 1.92,
+      "coins_text": "1.9",
+      "fps": 60.0,
+      "guide_target": "정비사 하늘",
+      "height": 1080,
+      "intro_seen": true,
+      "lesson": 4,
+      "mission_visible": false,
+      "modal": false,
+      "seen": [
+        "arrival",
+        "first_melt"
+      ],
+      "shot": "qa-v10-npc",
+      "width": 1920
+    },
+    {
+      "bag": 8.72385520466444,
+      "bag_text": "0.3 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 1.92,
+      "coins_text": "1.9",
+      "fps": 60.0,
+      "guide_target": "",
+      "height": 1080,
+      "intro_seen": true,
+      "lesson": 5,
+      "mission_visible": true,
+      "modal": true,
+      "seen": [
+        "arrival",
+        "first_melt",
+        "workshop"
+      ],
+      "shot": "qa-v10-workshop",
+      "width": 1920
+    },
+    {
+      "bag": 8.72385520466444,
+      "bag_text": "0.3 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 1.92,
+      "coins_text": "1.9",
+      "fps": 60.0,
+      "guide_target": "",
+      "height": 1080,
+      "intro_seen": true,
+      "lesson": 5,
+      "mission_visible": true,
+      "modal": false,
+      "seen": [
+        "arrival",
+        "first_melt",
+        "workshop"
+      ],
+      "shot": "qa-v10-complete",
+      "width": 1920
+    },
+    {
+      "bag": 200,
+      "bag_text": "7.1 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 1256789,
+      "coins_text": "1,256,789",
+      "fps": 44.0,
+      "guide_target": "",
+      "height": 1080,
+      "intro_seen": true,
+      "lesson": 5,
+      "mission_visible": true,
+      "modal": false,
+      "seen": [
+        "arrival",
+        "first_melt",
+        "workshop"
+      ],
+      "shot": "qa-v10-resource-full",
+      "width": 1920
+    },
+    {
+      "bag": 13875000.0,
+      "bag_text": "489,513 / 652,684 t",
+      "bar_height": 20.0,
+      "capacity": 18500000,
+      "coins": 1256789,
+      "coins_text": "1,256,789",
+      "fps": 43.0,
+      "guide_target": "",
+      "height": 1080,
+      "intro_seen": true,
+      "lesson": 5,
+      "mission_visible": true,
+      "modal": false,
+      "seen": [
+        "arrival",
+        "first_melt",
+        "workshop"
+      ],
+      "shot": "qa-v10-resource-large",
+      "width": 1920
+    },
+    {
+      "bag": 8.72385520466444,
+      "bag_text": "0.3 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 1.92,
+      "coins_text": "1.9",
+      "fps": 60.0,
+      "guide_target": "",
+      "height": 1080,
+      "intro_seen": true,
+      "lesson": 5,
+      "mission_visible": true,
+      "modal": true,
+      "seen": [
+        "arrival",
+        "first_melt",
+        "workshop"
+      ],
+      "shot": "qa-v10-journal",
+      "width": 1920
+    },
+    {
+      "bag": 8.72385520466444,
+      "bag_text": "0.3 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 1.92,
+      "coins_text": "1.9",
+      "fps": 51.0,
+      "guide_target": "",
+      "height": 1080,
+      "intro_seen": true,
+      "lesson": 5,
+      "mission_visible": true,
+      "modal": true,
+      "seen": [
+        "arrival",
+        "first_melt",
+        "workshop"
+      ],
+      "shot": "qa-v10-field-guide",
+      "width": 1920
+    },
+    {
+      "bag": 8.72385520466444,
+      "bag_text": "0.3 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 98800,
+      "coins_text": "98,800",
+      "fps": 145.0,
+      "guide_target": "",
+      "height": 1080,
+      "intro_seen": true,
+      "lesson": 5,
+      "mission_visible": true,
+      "modal": false,
+      "seen": [
+        "arrival",
+        "first_melt",
+        "workshop",
+        "power"
+      ],
+      "shot": "qa-v10-chapter",
+      "width": 1920
+    },
+    {
+      "bag": 94.0,
+      "bag_text": "3.3 / 7.1 t",
+      "bar_height": 20.0,
+      "capacity": 200,
+      "coins": 98800,
+      "coins_text": "98,800",
+      "fps": 60.0,
+      "guide_target": "융설기",
+      "height": 720,
+      "intro_seen": true,
+      "lesson": 3,
+      "mission_visible": false,
+      "modal": false,
+      "seen": [
+        "arrival",
+        "first_melt",
+        "workshop",
+        "power"
+      ],
+      "shot": "qa-v10-small-window",
+      "width": 1280
+    }
+  ],
+  "fixture": "Isolated native test project; game action functions replayed, currency/capacity and restoration fixtures used only for screenshots.",
+  "windows_hardware_tested": false
+}
